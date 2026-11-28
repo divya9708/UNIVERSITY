@@ -2,7 +2,7 @@
 
 # Python Activity Based Learning
 
-## Case Study: University Scholarship Allocation System
+## Case Study 1: University Scholarship Allocation System
 
 ### Student Details
 
